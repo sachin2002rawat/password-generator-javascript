@@ -51,7 +51,4 @@ It allows you to generate strong and secure passwords with adjustable length and
 ## 📝 Setup & Usage
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/password-generator.git
-
-
-## 📂 Project Structure
+   git clone https://github.com/your-username/password-generator.g
